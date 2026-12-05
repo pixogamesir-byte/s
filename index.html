@@ -1,12 +1,9 @@
 <!DOCTYPE html>
 <html lang="fa" dir="rtl">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
     <title>PIKSO GAMES</title>
-
     <link rel="icon" type="image/jpeg" href="pikso-logo-header.jpg">
 
     <style>
@@ -26,15 +23,12 @@
             color: white;
         }
 
-        /* هدر */
-
         header {
             background: #111124;
             padding: 22px;
             text-align: center;
             border-bottom: 1px solid #29294a;
             position: relative;
-            min-height: 75px;
         }
 
         .logo {
@@ -42,8 +36,6 @@
             font-size: 27px;
             font-weight: bold;
         }
-
-        /* دکمه پنل کاربری */
 
         .user-panel-link {
             position: absolute;
@@ -63,13 +55,12 @@
 
         .user-panel-link:hover {
             background: #a855f7;
+            transform: translateY(-50%) scale(1.05);
         }
 
         .user-panel-link[hidden] {
-            display: none !important;
+            display: none;
         }
-
-        /* دکمه منو */
 
         .menu-button {
             position: fixed;
@@ -85,8 +76,6 @@
             font-size: 25px;
             cursor: pointer;
         }
-
-        /* منوی کناری */
 
         .sidebar {
             position: fixed;
@@ -151,12 +140,6 @@
             background: #24143b;
         }
 
-        .sidebar-panel {
-            background: #7026b9;
-        }
-
-        /* پس زمینه منو */
-
         .menu-overlay {
             display: none;
             position: fixed;
@@ -168,8 +151,6 @@
         .menu-overlay.active {
             display: block;
         }
-
-        /* صفحه اصلی */
 
         .hero {
             text-align: center;
@@ -190,8 +171,6 @@
             color: #b9b9c9;
             line-height: 2;
         }
-
-        /* بازی ها */
 
         .games {
             padding: 60px 8%;
@@ -221,8 +200,9 @@
         }
 
         .game-card:hover {
-            transform: translateY(-5px);
+            transform: translateY(-7px);
             border-color: #9333ea;
+            box-shadow: 0 10px 30px rgba(147, 51, 234, 0.2);
         }
 
         .game-card img {
@@ -276,7 +256,15 @@
             margin-top: 15px;
         }
 
-        /* درباره ما */
+        /* افکت مخصوص بازی جدید */
+        .dual-ride {
+            border-color: #16a34a;
+        }
+
+        .dual-ride:hover {
+            border-color: #22c55e;
+            box-shadow: 0 10px 35px rgba(34, 197, 94, 0.2);
+        }
 
         .about {
             background: #111124;
@@ -284,8 +272,6 @@
             text-align: center;
             line-height: 2.2;
         }
-
-        /* پنجره آموزش */
 
         .video-modal {
             display: none;
@@ -337,8 +323,6 @@
             cursor: pointer;
         }
 
-        /* فوتر */
-
         footer {
             padding: 25px;
             text-align: center;
@@ -346,10 +330,7 @@
             background: #080810;
         }
 
-        /* موبایل */
-
         @media (max-width: 600px) {
-
             .hero h1 {
                 font-size: 30px;
             }
@@ -368,81 +349,41 @@
                 font-size: 12px;
             }
         }
-
     </style>
 </head>
 
 <body>
 
-    <!-- دکمه منو -->
-
-    <button class="menu-button" id="menuButton">
-        ☰
-    </button>
-
+    <button class="menu-button" id="menuButton">☰</button>
     <div class="menu-overlay" id="menuOverlay"></div>
-
-    <!-- منوی کناری -->
 
     <aside class="sidebar" id="sidebar">
 
         <div class="sidebar-header">
-
             <h2>PIKSO MENU</h2>
-
-            <button class="close-menu" id="closeMenu">
-                ✕
-            </button>
-
+            <button class="close-menu" id="closeMenu">✕</button>
         </div>
 
-        <a href="#home" class="menu-link">
-            🏠 خانه
-        </a>
-
-        <a href="#games" class="menu-link">
-            🎮 بازی‌ها
-        </a>
-
-        <a href="#about" class="menu-link">
-            ℹ️ درباره ما
-        </a>
-
-        <a href="dashboard.html" id="sidebarPanelLink" class="sidebar-panel" hidden>
-            👤 پنل کاربری
-        </a>
-
-        <a href="#" id="openTutorial">
-            📥 آموزش نصب بازی
-        </a>
-
-        <a href="login.html" id="loginLink">
-            🔐 ورود
-        </a>
-
-        <a href="register.html" id="registerLink">
-            📝 ثبت‌نام
-        </a>
+        <a href="#home" class="menu-link">🏠 خانه</a>
+        <a href="#games" class="menu-link">🎮 بازی‌ها</a>
+        <a href="#about" class="menu-link">ℹ️ درباره ما</a>
+        <a href="#" id="openTutorial">📥 آموزش نصب بازی</a>
+        <a href="login.html">🔐 ورود</a>
+        <a href="register.html">📝 ثبت‌نام</a>
 
         <a href="https://rubika.ir/piksogames"
-           target="_blank"
-           class="rubika-link">
+           target="_blank" class="rubika-link">
             💜 کانال روبیکا ما
         </a>
 
         <a href="https://rubika.ir/piksogames"
-           target="_blank"
-           class="rubika-link">
+           target="_blank" class="rubika-link">
             📢 تبلیغات
         </a>
 
-        <a href="trailers.html">
-            🎞️ تریلرها
-        </a>
+        <a href="trailers.html">🎞️ تریلرها</a>
 
     </aside>
-
-    <!-- هدر -->
 
     <header>
 
@@ -453,27 +394,14 @@
             👤 پنل کاربری
         </a>
 
-        <div class="logo">
-            PIKSO GAMES
-        </div>
+        <div class="logo">PIKSO GAMES</div>
 
     </header>
 
-    <!-- صفحه اصلی -->
-
     <section class="hero" id="home">
-
-        <h1>
-            به <span>PIKSO GAMES</span> خوش آمدید
-        </h1>
-
-        <p>
-            🎮 دنیای بازی‌های جذاب را با ما تجربه کنید.
-        </p>
-
+        <h1>به <span>PIKSO GAMES</span> خوش آمدید</h1>
+        <p>🎮 دنیای بازی‌های جذاب را با ما تجربه کنید.</p>
     </section>
-
-    <!-- بازی ها -->
 
     <section class="games" id="games">
 
@@ -481,15 +409,14 @@
 
         <div class="game-list">
 
+            <!-- THE END OF A WOLF -->
             <div class="game-card">
 
                 <img src="wolf.jpg" alt="THE END OF A WOLF">
 
                 <h3>🐺 THE END OF A WOLF</h3>
 
-                <div class="price">
-                    ۵۰٬۰۰۰ تومان
-                </div>
+                <div class="price">۵۰٬۰۰۰ تومان</div>
 
                 <a class="buy-button"
                    href="https://daramet.com/adms_mozi/products"
@@ -500,6 +427,7 @@
 
             </div>
 
+            <!-- WOLF RACING 1 -->
             <a class="game-card game-download"
                href="https://www.picofile.com/f/tN9NxENv5s/pixo-games.zip"
                target="_blank"
@@ -520,11 +448,30 @@
 
             </a>
 
+            <!-- DUAL RIDE -->
+            <a class="game-card game-download dual-ride"
+               href="https://www.picofile.com/f/7KvsJjngLw/MotoCity-PIXO-GAMES.zip"
+               target="_blank"
+               rel="noopener noreferrer">
+
+                <img src="kosmos.jpg"
+                     alt="DUAL RIDE">
+
+                <h3>🏍️ DUAL RIDE</h3>
+
+                <div class="free-label">
+                    🟢 دانلود رایگان
+                </div>
+
+                <p class="download-hint">
+                    📥 برای دانلود بازی کلیک کنید
+                </p>
+
+            </a>
+
         </div>
 
     </section>
-
-    <!-- درباره ما -->
 
     <section class="about" id="about">
 
@@ -536,8 +483,6 @@
         </p>
 
     </section>
-
-    <!-- آموزش نصب -->
 
     <div class="video-modal" id="videoModal">
 
@@ -557,14 +502,11 @@
 
     </div>
 
-    <!-- فوتر -->
-
     <footer>
         💜 © تمامی حقوق برای PIKSO GAMES محفوظ است.
     </footer>
 
     <script>
-
         document.addEventListener("DOMContentLoaded", function() {
 
             const menuButton = document.getElementById("menuButton");
@@ -578,19 +520,11 @@
             const tutorialVideo = document.getElementById("tutorialVideo");
 
             const userPanelLink = document.getElementById("userPanelLink");
-            const sidebarPanelLink = document.getElementById("sidebarPanelLink");
-
-            const loginLink = document.getElementById("loginLink");
-            const registerLink = document.getElementById("registerLink");
-
-            // باز کردن منو
 
             function showMenu() {
                 sidebar.classList.add("active");
                 menuOverlay.classList.add("active");
             }
-
-            // بستن منو
 
             function hideMenu() {
                 sidebar.classList.remove("active");
@@ -605,103 +539,67 @@
                 link.addEventListener("click", hideMenu);
             });
 
-            // آموزش نصب
-
             openTutorial.addEventListener("click", function(event) {
-
                 event.preventDefault();
-
                 hideMenu();
-
                 videoModal.classList.add("active");
-
             });
 
             function closeVideo() {
-
                 videoModal.classList.remove("active");
-
                 tutorialVideo.pause();
-
                 tutorialVideo.currentTime = 0;
-
             }
 
             closeTutorial.addEventListener("click", closeVideo);
 
             videoModal.addEventListener("click", function(event) {
-
                 if (event.target === videoModal) {
                     closeVideo();
                 }
-
             });
 
             document.addEventListener("keydown", function(event) {
-
                 if (event.key === "Escape") {
-
                     hideMenu();
-
                     closeVideo();
-
                 }
-
             });
 
-            // بررسی ورود کاربر
-
+            // بررسی ورود کاربر و نمایش پنل کاربری
             async function checkUserSession() {
-
                 try {
-
                     const response = await fetch("/api/me", {
-
                         method: "GET",
-
-                        credentials: "same-origin",
-
+                        credentials: "include",
                         cache: "no-store"
-
                     });
 
                     if (!response.ok) {
-
                         userPanelLink.hidden = true;
-                        sidebarPanelLink.hidden = true;
-
-                        loginLink.hidden = false;
-                        registerLink.hidden = false;
-
                         return;
-
                     }
 
                     const data = await response.json();
 
-                    const isLoggedIn = Boolean(data.username);
+                    const isLoggedIn =
+                        data.loggedIn === true ||
+                        data.isLoggedIn === true ||
+                        data.authenticated === true ||
+                        Boolean(data.username) ||
+                        Boolean(data.user);
 
                     userPanelLink.hidden = !isLoggedIn;
-                    sidebarPanelLink.hidden = !isLoggedIn;
-
-                    loginLink.hidden = isLoggedIn;
-                    registerLink.hidden = isLoggedIn;
 
                 } catch (error) {
-
                     console.error("خطا در بررسی وضعیت ورود:", error);
-
                     userPanelLink.hidden = true;
-                    sidebarPanelLink.hidden = true;
-
                 }
-
             }
 
             checkUserSession();
 
         });
-
     </script>
 
 </body>
